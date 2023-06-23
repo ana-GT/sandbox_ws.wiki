@@ -2,6 +2,7 @@
    ```
    git clone git@github.com:ana-gt/sandbox_ws
    cd sandbox_ws
+   git checkout rolling-devel
    ```
 
 2. Download packages:
